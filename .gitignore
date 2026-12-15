@@ -55,3 +55,9 @@ slurm-*.out
 
 # HTML reports
 *.html
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+
+# data and analysis location
+storage*
