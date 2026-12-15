@@ -1,0 +1,10 @@
+[workspace]
+authors = ["Mimmi Eriksson <mimmi.eriksson@umu.se>"]
+channels = ["conda-forge", "bioconda"]
+name = "neo-multifas_trial_inbreeding"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
