@@ -9,6 +9,7 @@ If you are working with the UPSCb reference folder, please indicate the species 
 
 ## Abstract
 
+This project aims to investigate the relationship between inbreeding, deleterious mutation load, social status, and reproductive success in the group-living cichlid fish *Neolamprologus multifasciatus* by assessing genomic signatures of inbreeding and quantifying deleterious genetic variation.
 
 ## Setup
 
